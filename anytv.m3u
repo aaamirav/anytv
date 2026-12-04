@@ -84,6 +84,8 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_1/live.livx/playlist.m3
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_doco/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="OneEdge.il" group-title="Israel" tvg-logo="https://images.open-epg.com/x1761.png",One Edge (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_edge/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="PatefonaTV.il" group-title="Israel" tvg-logo="https://patefona.com/img/icon-512.png",Patefona TV (720p)
+https://tv.patefona.com/tv/live.m3u8
 #EXTINF:-1 tvg-id="TheIsraeliNetwork.il" group-title="Israel" tvg-logo="https://i.imgur.com/wOsArb9.png",The Israeli Network (540p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/the_israeli_network/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="VivaIstanbul.il" group-title="Israel" tvg-logo="https://cdn.epg.one/img2/88006.png",Viva Istanbul (1080p)
